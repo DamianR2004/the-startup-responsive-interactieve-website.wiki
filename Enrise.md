@@ -1,4 +1,86 @@
 # Analyseren 🔍
+
+![adlfhvwbahid](https://github.com/DamianR2004/the-startup-responsive-interactieve-website/assets/144007686/665758c1-314b-4088-bc6e-674df1e8d0f5)
+
+
+
+
+
+Voor sprint 6 hebben wij een nieuwe opdracht gekregen namelijk: Ontwerp en bouw een responsive website voor een opdrachtgever. Deze keer heb ik een opdracht gekregen van Enrise, dit is een bedrijf die verschillende (web)applicaties bouwt voor andere bedrijven. Een paar voorbeelden hiervan zijn: [Simpel](simpel.nl) , [Autotrack](https://www.autotrack.nl) en [Gaspedaal](gaspedaal.nl).
+
+Wij hebben de opdracht gekregen om de whitepaper site te verbeteren. Dit komt omdat de huidige site niet voldoet aan de huisstijl en op een ander systeem is gebouwd dan de 'main' site. Onze opdracht is om een nieuwe pagina voor de whitepapers te maken die overeenkomt met de huisstijl van Enrise.
+
+
+## Mindmap
+
+Voordat we naar Amersfoort afreisden kregen we de opdracht om een mindmap te maken met alle informatie die wel al op internet konden vinden. Hieronder heb ik een foto ingevoegd:
+
+![Untitled_Artwork](https://github.com/DamianR2004/the-startup-responsive-interactieve-website/assets/144007686/1cf4713e-fb21-479e-a89a-0e63a20cea7e)
+
+
+## Briefing/Debriefing
+
+Debriefing Enrise BV
+Gemaakt door Jelte Cost en Damian Romeijn
+
+### Contact informatie
+Bedrijfsnaam: [Enrise BV](https://enrise.com/)
+Voor- en Achternaam van contactpersoon: [Arthur Geel](https://nl.linkedin.com/in/ajgeel)
+Adres bedrijf: [Euroweg 20, 3825 HD Amersfoort](https://maps.app.goo.gl/JBFW7twJjx8hKYddA)
+E-mail: [ageel@enrise.com](mailto:ageel@enrise.com)
+Datum voor gesprekken/meetings
+Datum aanvraag: Maandag 08-01-24 om 14:00 | [Bezoek op locatie](https://maps.app.goo.gl/JBFW7twJjx8hKYddA)
+Datum oplevering: Donderdag 25-01-24 om 14:00 | [Bezoek op locatie](https://maps.app.goo.gl/JBFW7twJjx8hKYddA)
+
+### De Opdracht
+Wat is het probleem?
+[De pagina waar je de Whitepapers met een formulier kunt](https://info.enrise.com/ecommerce-keuzegids)
+[aanvragen](https://info.enrise.com/ecommerce-keuzegids) is gebouwd in een ander systeem. Dit is te zien aan het design: het is
+minder mooi afgewerkt dan onze ‘echte' website. Binnen de verschillende pagina’s voor de whitepapers worden ook verschillende designs gebruikt. Zo staan Enrise logo’s op verschillende plekken en wordt er bij de whitepaper “Van start-up naar scale-up” een ander kleurenschema en lay-out gebruikt. 
+
+### Wat gaan we eraan doen om deze website te verbeteren?
+We gaan een nieuw design maken die goed matcht met het vorige design van de website zodat het niet lijkt alsof het een totaal andere pagina is van het [main domain](https://enrise.com/) (https://enrise.com/). 
+
+We zorgen ervoor dat je op de pagina als eerste de download knop ziet en een goed duidelijk layout ziet zodat je eerst duidelijk ziet dat je gegevens moet invullen om die document te downloaden.
+
+Voor deze pagina zorgen we er eerst voor dat de pagina door middel van mobile first responsive wordt gemaakt. Daardoor zal deze pagina goed werken op mobiel en tablets maar ook op grotere schermen zoals een monitor of laptop.
+We letten bij het ontwerp en uitwerking speciaal op [accessibility](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/What_is_accessibility), kleuren en het daarbij horende contrast, responsiveness en natuurlijk de huisstijl van [Enrise](https://enrise.com/).
+
+
+
+
+### De tools die wij gebruiken voor het testen van de pagina:
+Wcag
+Lighthouse
+Handmatig
+User test
+### Voorbeelden / Inspiratie die wij kunnen gebruiken voor het maken van het ontwerp:
+[Behance](https://www.behance.net/)
+[Dribbble ](https://dribbble.com/)
+[Pinterest](https://nl.pinterest.com/)
+[one page love](https://onepagelove.com/)
+Extra informatie die wij kunnen gebruiken voor het maken van de website:
+Het is niet verplicht om een framework als [Tailwind](https://tailwindcss.com/) te gebruiken, maar het kan wel helpen sinds dat de [originele website van Enrise](https://enrise.com/) is gemaakt door middel van [Tailwind](https://tailwindcss.com/).
+    -	Daarnaast hebben wij ook een [branding guide](https://enrise.com/branding/) van Enrise gekregen.    
+	Door middel van deze branding guide kunnen wij dezelfde kleuren, logo’s 
+	en typografie gebruiken.
+Bronnen:
+https://enrise.com/
+https://enrise.com/branding
+https://tailwindcss.com/
+https://www.behance.net/
+https://dribbble.com/
+https://nl.pinterest.com/
+https://onepagelove.com/
+https://developer.mozilla.org/en-US/docs/Learn/Accessibility/What_is_accessibility
+https://nl.linkedin.com/
+https://nl.linkedin.com/in/ajgeel
+
+
+
+
+In deze wiki laat ik zien hoe 
+
 # Ontwerpen ✏️
 
 ## Schetsen
