@@ -14,7 +14,7 @@ In deze wiki laat ik de opbouw en progressie van dit project zien door middel va
 
 ## Mindmap
 
-Voordat we naar Amersfoort afreisden kregen we de opdracht om een mindmap te maken met alle informatie die wel al op internet konden vinden. Hieronder heb ik een foto ingevoegd:
+Daarnaast hebben we de opdracht gekregen om een mindmap te maken. hier hebben we alle informatie die we hebben gekregen in verwerkt.  Hieronder heb ik een foto ingevoegd:
 
 ![Untitled_Artwork](https://github.com/DamianR2004/the-startup-responsive-interactieve-website/assets/144007686/1cf4713e-fb21-479e-a89a-0e63a20cea7e)
 
