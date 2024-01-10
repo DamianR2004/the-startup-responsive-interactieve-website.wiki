@@ -10,6 +10,7 @@ Voor sprint 6 hebben wij een nieuwe opdracht gekregen namelijk: Ontwerp en bouw 
 
 Wij hebben de opdracht gekregen om de whitepaper site te verbeteren. Dit komt omdat de huidige site niet voldoet aan de huisstijl en op een ander systeem is gebouwd dan de 'main' site. Onze opdracht is om een nieuwe pagina voor de whitepapers te maken die overeenkomt met de huisstijl van Enrise.
 
+In deze wiki laat ik de opbouw en progressie van dit project zien door middel van de verschillende fases van de development-life-cycle.
 
 ## Mindmap
 
@@ -79,7 +80,6 @@ https://nl.linkedin.com/in/ajgeel
 
 
 
-In deze wiki laat ik zien hoe 
 
 # Ontwerpen ✏️
 
