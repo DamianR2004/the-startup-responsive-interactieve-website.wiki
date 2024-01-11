@@ -107,12 +107,23 @@ Hieronder heb ik de 2 designs ingevoegd:
 
 
 
-## Breakdownschets 
+## Breakdown-schets 
 
 Tenslotte heb ik ook nog een breakdownschets gemaakt. Hier heb ik alle verschillende HTML en CSS elementen neergezet die ik ga gebruiken. Deze pagina heb ik genstructureerd door een header, main en footer te gebruiken. Voor de css vond ik het nog lastig om een breakdown te maken omdat ik nog niet zeker weet wat voor groottes, wijdtes kleuren moet gebruiken. Hieronder heb ik een foto van de breakdownschets ingevoegd:
 
 
 ![IMG_4443](https://github.com/DamianR2004/the-startup-responsive-interactieve-website/assets/144007686/f4611efd-9094-45bd-a629-a31c15d61fee)
+
+
+### Feedback breakdown-schets
+
+Ook heb ik nog wat feedback gekregen op verschillende punten namelijk:
+
+1. Zorg ervoor dat je headings op volgorde gebruikt, de verschillende soorten (h1 t/m h6) kan je makkelijk bewerken in CSS.
+2. Gebruik 1 form in plaats van meerdere, anders gaat er 1 kapot.
+3. SVG is niet overal nodig, je kan ook alleen een lijst gebruiken. Deze bulletpoints kan je nog aanpassen in CSS.
+
+
 
 
 
