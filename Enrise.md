@@ -129,4 +129,9 @@ Ook heb ik nog wat feedback gekregen op verschillende punten namelijk:
 
 # Bouwen 🔨
 # Integreren ⚙️
+
+Hier staat de lieveling van mijn site: 
+
+[Enrise](https://damianr2004.github.io/the-startup-responsive-interactieve-website/)
+
 # Testen 👀
