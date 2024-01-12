@@ -135,3 +135,11 @@ Hier staat de lieveling van mijn site:
 [Enrise](https://damianr2004.github.io/the-startup-responsive-interactieve-website/)
 
 # Testen 👀
+
+### Code review week 1
+
+In deze week heb ik wat issues/feedback op mijn HTML gekregen. Deze heb ik zowel hier als in mijn project board neergezet.
+
+1. Image in header lijst is niet nodig
+2. Let op de line spacing
+3. Gebruik een ander logo (deze is te groot en geen goede kwaliteit)
