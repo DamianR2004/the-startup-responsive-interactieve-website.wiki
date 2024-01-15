@@ -123,6 +123,22 @@ Ook heb ik nog wat feedback gekregen op verschillende punten namelijk:
 2. Gebruik 1 form in plaats van meerdere, anders gaat er 1 kapot.
 3. SVG is niet overal nodig, je kan ook alleen een lijst gebruiken. Deze bulletpoints kan je nog aanpassen in CSS.
 
+### Wireflow op papier
+
+Tenslotte heb ik nog nog een wireflow op papier gemaakt met de 3 verschillende states. Hieronder leg ik ze even uit:
+
+1. Als een gebruiker de whitepaper wilt downloaden kan dat door op de download knop te klikken op de site ( feedforward ) 
+2. Wanneer er op deze knop wordt geklikt komt er een menu in beeld waar verschillende gegevens zoals: Naam, Emailadres en Telefoonnummer (feedback). Ook staat er dan weer een download button in beeld om verder te gaan (feedforward) 
+3. In deze state wordt de gebruiker bedankt voor het downloaden (feedback) en heeft het nog de optie om het bestand via een link te downloaden.
+
+
+Ik heb geen extra breakdown schets gemaakt omdat deze exact hetzelfde zou zijn als de vorige versie. Ik heb nog wel de feedback van deze breakdown-schets verwerkt en kleuren aan beide HTML en CSS gegeven. Hieronder heb ik een foto van de het wireflow en de verbeterde breakdown-schets neergezet:
+
+![IMG_4456](https://github.com/DamianR2004/the-startup-responsive-interactieve-website/assets/144007686/fc981328-d4e2-4c6d-b41b-4f43e7469c9e)
+
+
+![IMG_4457](https://github.com/DamianR2004/the-startup-responsive-interactieve-website/assets/144007686/8a86b14d-7a7d-4d87-99b9-ebf2290d19f4)
+
 
 
 
