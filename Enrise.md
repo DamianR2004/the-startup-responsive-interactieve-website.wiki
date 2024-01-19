@@ -242,6 +242,24 @@ JS:
 Patrick maakt gebruik van verschillende elementen binnen JS zoals var en i++. Dit zijn dingen die ik zelf nog niet gebruik en ook nog niet helemaal begrijp. Dus ik ga later onderzoeken wat dit precies doet en hoe ik het zelf zou kunnen gebruiken. 
 
 
-Jason
+### Jason
+
+Issues:
+
+1. Een vergelijkbaar probleem dat Patrick ook had was het niet gebruiken van een heading wanneer er een article aanwezig is. Dit is te verhelpen door een section te gebruiken of een heading in te voegen.
+
+https://github.com/Jason2426/the-startup-responsive-interactieve-website/issues/15
+
+2. Ten tweede had Jason een illegale spacing bij het inladen van zijn image. In de regel waar je de source neerzet mag er geen spatie tussen zitten. Dit is gelukkig op te lossen door %20 te gebruiken op de plek van de spacing.
+
+https://github.com/Jason2426/the-startup-responsive-interactieve-website/blob/f5e5e32fb51b5554d4bbcca08e0424970d8ff3b8/index.html#L126
+
+Suggestie: Kijk of je gebruik kan maken van een svg
+
+1. Momenteel wordt er gebruik gemaakt van een i om een icon te gebruiken. Misschien kan je dit verwisselen met een svg. Deze zijn beter aan te passen.
+
+JS
+
+1. Op het gebied van JS hebben we best veel dingen die overeenkomen. Zoals het terughalen en verstoppen van een element door middel van javascript. Iets wat ik nog niet heb gedaan is het gebruik van if en else, dit had ik al eerder aangegeven. Zelf zou ik nog wel 'let' i.p.v. 'const' gebruiken.
 
 
