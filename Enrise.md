@@ -203,12 +203,45 @@ Het einddoel van deze test is het 'downloaden' van het bestand.
 
 
 
+## Code review 3 studenten
+
+### Jesse
+
+Voor Jesse heb ik verschillende issues ingeschoten namelijk:
+
+1. Je kan de trail slash aan het einde van links en meta elementen weghalen. Dit veranderd de pagina niet en gaat geen error in de validator geven
+
+https://github.com/OvenMagnetron/the-startup-responsive-interactieve-website/issues/5
+
+Suggesties:
+
+1. Kijk of je een heading kan gebruiken binnen het article.
+   De validator geeft een error aan, kijk of je gebruik kan maken van een heading of gebruik een section.
+
+https://github.com/OvenMagnetron/the-startup-responsive-interactieve-website/issues/7
+
+JS: 
+
+Wat opvalt aan deze JS is het gebruik van if en else. Dit is goed doorgedacht en efficient. Dit kan ik ook gaan gebruiken
 
 
+### Patrick
+
+Ook voor Patrick heb ik verschillende issues ingeschoten namelijk:
+
+1. Hetzelfde ding wat Jesse ook had over de trail slash die niet nodig is.
+
+https://github.com/Patrickkhr/opdracht-component-detail-pagina/issues/4
+
+2. Kijk of er een heading kan worden gebruikt in je article. Dit is beter voor mensen met een screenreader en geeft dan geen melding aan in de validator.
+
+https://github.com/Patrickkhr/opdracht-component-detail-pagina/issues/5
+
+JS:
+
+Patrick maakt gebruik van verschillende elementen binnen JS zoals var en i++. Dit zijn dingen die ik zelf nog niet gebruik en ook nog niet helemaal begrijp. Dus ik ga later onderzoeken wat dit precies doet en hoe ik het zelf zou kunnen gebruiken. 
 
 
-
-
-
+Jason
 
 
