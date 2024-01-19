@@ -167,3 +167,48 @@ In deze week heb ik wat issues/feedback op mijn HTML gekregen. Deze heb ik zowel
 3. Nu heb ik een svg ingevoegd die een betere kwaliteit heeft en sneller inlaadt.
 
 Ik heb deze issues afgesloten en en comment achtergelaten.
+
+
+## User test met scenario
+
+Hier heb ik een user test met een scenario beschreven.
+
+### Lijst met taken
+
+De gebruiker moet:
+
+1. Op download kunnen klikken waarna een formulier verschijnt
+2. Zijn/haar gegevens kunnen invullen, daarnaast moeten deze perse worden ingevuld.
+3. Daarna weer op download klikken om het te bevestigen
+
+### Het test scenario
+
+Heinrich (56) is erg geïnteresseerdin verschillende Content Management Systemen om websites te maken. Momenteel maakt hij gebruik van Wordpress maar is benieuwd welke Content Management Systemen er nog meer zijn. Hij had al eerder gehoord dat ENRISE verschillende whitepapers op haar website heeft staan, ook stond hier de CMS keuzegids tussen die hij nodig heeft. Nu wilt hij dit downloaden maar weet niet hoe.
+
+Het einddoel van deze test is het 'downloaden' van het bestand.
+
+### Test door Lisa: 
+
+1. Weet de gebruiker de download knop te vinden?
+
+✅ Is het vinden. Staat alleen helemaal onderaan de pagina. 
+
+2. Kan de gebruiker zijn/haar gegevens invullen en op de checkbox klikken? Ook mag het formulier niet werken als
+
+✅ Ja is mogelijk, alleen gaat het kapot als er meer dan 12 cijfers worden ingevuld.
+
+3. Kan de gebruiker het formulier sluiten?
+
+✅ Ja dit is mogelijk, en ook makkelijk te vinden.
+
+
+
+
+
+
+
+
+
+
+
+
