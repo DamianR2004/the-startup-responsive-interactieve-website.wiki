@@ -165,3 +165,5 @@ In deze week heb ik wat issues/feedback op mijn HTML gekregen. Deze heb ik zowel
 1. Is opgelost door geen lijst meer voor de rechterkant te gebruiken en een svg in te voegen.
 2. Ik heb de HTML nog eens doorlopen en alles beter gestructureerd.
 3. Nu heb ik een svg ingevoegd die een betere kwaliteit heeft en sneller inlaadt.
+
+Ik heb deze issues afgesloten en en comment achtergelaten.
