@@ -159,3 +159,9 @@ In deze week heb ik wat issues/feedback op mijn HTML gekregen. Deze heb ik zowel
 1. Image in header lijst is niet nodig
 2. Let op de line spacing
 3. Gebruik een ander logo (deze is te groot en geen goede kwaliteit)
+
+### Oplossing issues week 1
+
+1. Is opgelost door geen lijst meer voor de rechterkant te gebruiken en een svg in te voegen.
+2. Ik heb de HTML nog eens doorlopen en alles beter gestructureerd.
+3. Nu heb ik een svg ingevoegd die een betere kwaliteit heeft en sneller inlaadt.
