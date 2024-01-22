@@ -262,4 +262,3 @@ JS
 
 1. Op het gebied van JS hebben we best veel dingen die overeenkomen. Zoals het terughalen en verstoppen van een element door middel van javascript. Iets wat ik nog niet heb gedaan is het gebruik van if en else, dit had ik al eerder aangegeven. Zelf zou ik nog wel 'let' i.p.v. 'const' gebruiken.
 
-
